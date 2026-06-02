@@ -37,7 +37,7 @@ public class conditions {
             System.out.println("El numero es cero");
         }
 
-        //Crea un programa que diga si un numero es par o impar
+        //Crea un programa que diga si un numero es par o impar iksjd
 
         int num = 3;
 
